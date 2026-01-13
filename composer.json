@@ -1,0 +1,20 @@
+{
+  "name": "admin/php",
+  "autoload": {
+    "psr-4": {
+      "Admin\\Php\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "BichNgoc",
+      "email": "ngoc43456@gmail.com"
+    }
+  ],
+  "require": {
+    "google/apiclient": "^2.12"
+  },
+  "config": {
+    "block-insecure": false
+  }
+}

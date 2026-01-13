@@ -1,0 +1,9 @@
+/uploads/*
+!/uploads/.gitkeep
+
+/images/*.jpg
+/images/*.png
+/images/*.jpeg
+
+*.log
+.env
